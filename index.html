@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="name" content="Meteor Shield" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meteor Shield</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud">
+      <div class="brand">
+        <span class="brand-mark">✈</span>
+        <div>
+          <span class="brand-name">METEOR</span>
+          <span class="brand-sub">SHIELD</span>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Ұпай</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="divider"></div>
+        <div class="stat danger">
+          <span class="stat-label">Жарылғандар</span>
+          <strong><span id="missed">0</span><small>/10</small></strong>
+        </div>
+      </div>
+    </header>
+
+    <section id="game" class="game-area" aria-label="Meteor Shield ойыны">
+      <canvas id="canvas"></canvas>
+
+      <div id="startScreen" class="overlay">
+        <div class="panel">
+          <div class="plane-emblem">✈</div>
+          <p class="eyebrow">MISSIA BAIDALANUY</p>
+          <h1>Метеориттерге<br><span>қарсы тұр!</span></h1>
+          <p class="instructions">Ұшақты басқар: бағыт пернелері немесе тінтуір.<br>50 метеоритті атып жеңіске жет!</p>
+          <button id="startButton" class="primary-button">ОЙЫНДЫ БАСТАУ <span>›</span></button>
+        </div>
+      </div>
+
+      <div id="endScreen" class="overlay hidden">
+        <div class="panel">
+          <div id="endIcon" class="plane-emblem">★</div>
+          <p id="endEyebrow" class="eyebrow">МИССИЯ АЯҚТАЛДЫ</p>
+          <h1 id="endTitle">Жеңіс!</h1>
+          <p id="endText" class="instructions"></p>
+          <button id="restartButton" class="primary-button">ҚАЙТА ОЙНАУ <span>↻</span></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <span><kbd>←</kbd><kbd>→</kbd> Қозғалу</span>
+      <span><kbd>БОС</kbd> Ату</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
